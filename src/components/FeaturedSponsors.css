@@ -1,0 +1,278 @@
+.featured-section {
+  padding: 80px 8% 120px;
+}
+
+.featured-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.featured-header h2 {
+  color: white;
+  font-size: 32px;
+  white-space: nowrap;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.featured-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* =========================
+   FEATURED CARD
+========================= */
+
+.hero-sponsor-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 340px;
+
+  padding: 50px 90px;
+
+  border-radius: 24px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(88,101,242,0.08),
+      rgba(0,0,0,0.95)
+    );
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  overflow: hidden;
+
+  transition: all 0.4s ease;
+}
+
+.hero-sponsor-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 0 50px rgba(88,101,242,0.15);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.main-logo {
+  width: 230px;
+  height: auto;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(0 0 25px rgba(255,255,255,0.15));
+
+  animation: floatLogo 5s ease-in-out infinite;
+}
+
+/* =========================
+   TEXT BLOCK
+========================= */
+
+.main-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.main-text span {
+  font-size: 82px;
+  font-weight: 800;
+
+  line-height: 0.92;
+
+  letter-spacing: -3px;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #dbeafe,
+    #93c5fd,
+    #67e8f9
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sponsor-name {
+  margin-top: 22px;
+
+  color: #d4d4d4;
+
+  font-size: 22px;
+
+  letter-spacing: 4px;
+
+  text-transform: uppercase;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+.main-badge {
+  position: absolute;
+
+  left: 30px;
+  top: 50%;
+
+  transform:
+    translateY(-50%)
+    rotate(180deg);
+
+  writing-mode: vertical-rl;
+
+  color: rgba(255,255,255,0.75);
+
+  font-size: 18px;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+/* =========================
+   REVERSE CARD
+========================= */
+
+.hero-sponsor-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.hero-sponsor-card.reverse .main-badge {
+  left: auto;
+  right: 30px;
+}
+
+/* =========================
+   ORBS
+========================= */
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+}
+
+.orb-1 {
+  width: 240px;
+  height: 240px;
+
+  background: #8b5cf6;
+
+  top: -80px;
+  right: -80px;
+
+  opacity: 0.15;
+}
+
+.orb-2 {
+  width: 220px;
+  height: 220px;
+
+  background: #4f46e5;
+
+  bottom: -80px;
+  left: -80px;
+
+  opacity: 0.12;
+}
+
+/* =========================
+   FLOAT ANIMATION
+========================= */
+
+@keyframes floatLogo {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 1200px) {
+  .main-text span {
+    font-size: 60px;
+  }
+
+  .main-logo {
+    width: 180px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-sponsor-card,
+  .hero-sponsor-card.reverse {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 40px;
+
+    padding: 60px 30px;
+  }
+
+  .main-text {
+    align-items: center;
+  }
+
+  .main-text span {
+    font-size: 50px;
+    text-align: center;
+  }
+
+  .main-badge {
+    position: static;
+
+    transform: none;
+
+    writing-mode: horizontal-tb;
+
+    margin-bottom: 20px;
+  }
+
+  .hero-sponsor-card.reverse .main-badge {
+    right: auto;
+  }
+
+  .main-logo {
+    width: 160px;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-text span {
+    font-size: 36px;
+  }
+
+  .sponsor-name {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+}

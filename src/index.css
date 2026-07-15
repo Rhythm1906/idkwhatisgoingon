@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=JetBrains+Mono:wght@400;500;600&family=Londrina+Solid:wght@300;400;900&family=Londrina+Sketch&family=Space+Grotesk:wght@400;500;600;700;900&display=swap');
 @import "tailwindcss";
 
@@ -64,3 +65,20 @@ body {
   border-color: rgba(128, 74, 138, 0.45);
 }
 
+=======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #05010f;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  border: none;
+}
+>>>>>>> 9f5196de03c1baf6de0412eca1b1f431469ea093
