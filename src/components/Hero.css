@@ -1,0 +1,193 @@
+.hero {
+  min-height: 100vh;
+  background: #05010f;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+    
+  padding: 0 8%;
+}
+
+.hero-left {
+  max-width: 600px;
+}
+
+.hero-left h1 {
+  font-style: italic;
+  font-variant-ligatures: additional-ligatures;
+  font-size: 5rem;
+  line-height: 1;
+  margin: 20px 0;
+  /* align-items: center; */
+}
+
+.hero-left p {
+  color: #9ca3af;
+  font-size: 1.1rem;
+  font-style: calibri;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.hero-buttons button {
+  padding: 14px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.hero-right {
+  position: absolute; /* Pulls it out of the side-by-side flex flow */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Places it safely behind the text content */
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0; /* Removes any extra space around the canvas */
+}
+
+.magic-rings-container {
+  width: 100%;
+  height: 100%;
+  position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================
+   IMPROVISED HERO CONTENT CARD Layout
+========================================================== */
+
+.hero-content {
+  position: relative;
+  z-index: 10; /* Keeps layout layered securely on top of canvas graphics */
+  max-width: 680px; /* Reduced to snap the alignment tightly together */
+  
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Changed from center to left-aligned for an elite premium dashboard layout */
+  text-align: left;
+
+  /* --- ADVANCED GLASSMORPHISM WITH BORDER GLOW --- */
+  background: linear-gradient(
+    135deg,
+    rgba(15, 7, 34, 0.45) 0%,
+    rgba(5, 1, 15, 0.7) 100%
+  );
+  backdrop-filter: blur(20px);       
+  -webkit-backdrop-filter: blur(20px);
+  
+  padding: 60px;               
+  border-radius: 32px;              
+  
+  /* Dual layer borders: Hairline top reflection */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(192, 132, 252, 0.2); 
+  
+  /* Ambient dark shadow mix to pop out from the WebGL depths */
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.6),
+    inset 0 0 20px rgba(255, 255, 255, 0.02); 
+    
+  transition: border-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Subtle pulse border interaction when hovering near the card content */
+.hero-content:hover {
+  border-top-color: rgba(66, 252, 255, 0.4);
+  box-shadow: 
+    0 30px 70px rgba(0, 0, 0, 0.7),
+    0 0 40px rgba(124, 58, 237, 0.1);
+}
+
+/* --- HIGH INTENSITY VIBRANT NEON GRADIENT HEADER --- */
+.hero-content h1 {
+  font-size: 5.2rem; 
+  line-height: 1.05; 
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 0 0 24px 0; 
+  
+  /* Swapped muted brown with premium energetic cyan and lavender-purple gradients */
+  background: linear-gradient(135deg, #ffffff 30%, #c084fc 70%, #42fcff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  
+  filter: drop-shadow(0 4px 12px rgba(5, 1, 15, 0.5));
+}
+
+.hero-content p {
+  color: #94a3b8; /* Cleaner slate color tone for high-fidelity legibility */
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+}
+
+/* ==========================================================
+   IMPROVISED PREMIUM CYBER BUTTONS
+========================================================== */
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+/* Primary Button (Become Sponsor) */
+.hero-buttons button:first-child {
+  background: linear-gradient(135deg, #a855f7, #6366f1); /* Vibrant purple-indigo mix */
+  color: white;
+  padding: 16px 36px;
+  border-radius: 14px; /* Shifted from pills to sharp modern cards */
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.35);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.hero-buttons button:first-child:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.1);
+  box-shadow: 
+    0 12px 28px rgba(168, 85, 247, 0.5),
+    0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Secondary Button (Download Brochure) */
+.hero-buttons button:last-child {
+  background: rgba(255, 255, 255, 0.02);
+  color: #e2d5ff;
+  padding: 16px 36px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-buttons button:last-child:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(66, 252, 255, 0.4); /* Glow matching the laser system color accents */
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
