@@ -1,0 +1,6 @@
+{
+  "name": "Tech Fest Website",
+  "description": "An interactive landing page, schedule tracker, and registration system for a modern engineering and technology festival.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
